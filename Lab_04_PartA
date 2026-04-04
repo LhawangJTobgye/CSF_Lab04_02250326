@@ -1,0 +1,19 @@
+# Iterative Fibonacci Generator #
+
+# 1. Basically, it will Take input from the user #
+x = int(input("Enter how many terms of the Fibonacci sequence you would like: "))
+
+# 2. First we will start with the initial two Fibonacci numbers. #
+a, b = 0, 1
+
+print("The Fibonacci Sequence is:")
+# 3. Then we print out the sequence using a for loop #
+for i in range(x):
+    print(a, end=" ")
+    a, b = b, a + b
+
+# The loop will run for 'n' number of times based on the user input # 
+# Update values:
+# 'a' becomes the next number
+# 'b' becomes the sum of previous two numbers
+    
